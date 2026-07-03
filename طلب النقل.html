@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+ <link rel="icon" href="image/icon.png" sizes="32x32" type="image/png" />
+
+    <!-- أيقونة كبيرة للأجهزة المحمولة -->
+    <link rel="apple-touch-icon" href="image/icon.png" sizes="180x180" />
+    <link rel="apple-touch-icon" href="image/icon-512.png" sizes="512x512" />
+    <script src="https://kit.fontawesome.com/316104c3ce.js" crossorigin="anonymous"></script>
+    <title>المملكة لنقل الاثاث</title>
+</head>
+
+<body>
+    <div class="conect-nav">
+        <div class=" socal-link">
+              <div class="icon">
+                        <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.twitter.com/"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+        </div>
+        <div class="info-conect">
+            <div class="conect">
+                <i class="fa-solid fa-phone"></i>
+                <span>0560719313</span>
+            </div>
+            <div class="conect">
+                <i class="fa-solid fa-envelope"></i>
+                <span>mmlktalathath84@gmail.com</span>
+            </div>
+            <div class="conect">
+                <i class="fa-solid fa-location-dot"></i>
+                <span> القصيم , المملكة العربية السعودية</span>
+            </div>
+        </div>
+    </div>
+    <header class="header" id="header">
+        <nav class="navbar">
+            <a href="#" class="nav-logo">
+                <img src="image/المملكة لنقل الاثاث.png" alt="logo image" width="100%" height="100%">
+
+            </a>
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="./index.html" class="active-link">الرئيسية</a></li>
+                    <li><a href="./من نحن .html">من نحن</a></li>
+                    <li><a href="./فروعنا .html">فروعنا </a></li>
+                    <li><a href="./خدماتنا.html">خدماتنا</a></li>
+                    <li><a href="./اتصل بنا.html">اتصل بنا </a></li>
+
+                </ul>
+                <div class="nav-close icons" id="nav-close">
+                    <i class="fa-solid fa-xmark"></i>
+                </div>
+                  <a href="#" class="nav-logo-menu">
+                <img src="image/المملكة (2).png" alt="logo image" width="100%" height="100%">
+
+            </a>
+            </div>
+            <div class="icons">
+                <i class="fa-solid fa-bars" id="menu-bar"></i>
+                <button class="btn-toggle">
+          <i class="fa-solid fa-truck-fast"></i>
+                    <a href="/طلب النقل.html">طلب النقل</a>
+                </button>
+
+
+            </div>
+        </nav>
+
+    </header>
+      <section id="page-header" class="about-header">
+        <h1 >طلب عرض سعر نقل اثاث</h1>
+    </section>
+     <!-- Main Section -->
+   <div class="main-section">
+        <div class="container">
+            <!-- Form Container -->
+            <div class="form-container">
+                <h1 class="form-title">طلب نقل</h1>
+                <form id="serviceForm" method="post" action="#" aria-label="طلب خدمة نقل">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="الاسم" required>
+                    </div>
+                    <div class="input-group-two">
+                        
+                    <div class="form-group half">
+                        <input type="tel" id="phone" name="phone" placeholder="رقم الجوال" required
+                            pattern="[0-9()#&+*-=.]+">
+                    </div>
+
+                    <div class="form-group half">
+                        
+                        <input type="email" id="email" name="email" placeholder="البريد الالكتروني" required>
+                    </div>
+                    </div>
+
+
+                    <div class="form-group">
+                        <input type="text" id="city" name="city" placeholder="المدينة" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" id="address" name="address" placeholder="ادخل عنوانك كاملاً" required>
+                    </div>
+
+                    <div class="form-group">
+                        <select id="propertyType" name="propertyType" required>
+                            <option value="">اختر نوع العقار</option>
+                            <option value="شقة">شقة</option>
+                            <option value="فيلا">فيلا</option>
+                            <option value="مكتب">مكتب</option>
+                            <option value="أخري">أخري</option>
+                        </select>
+                    </div>
+
+                  <div class="input-group-two">
+                      <div class="form-group half">
+                        <input type="text" id="fromFloor" name="fromFloor"
+                            placeholder="طابق نقل الاثاث من العقار القديم">
+                    </div>
+
+                    <div class="form-group half">
+                        <input type="text" id="toFloor" name="toFloor" placeholder="طابق نقل الاثاث الي العقار الجديد">
+                    </div>
+                  </div>
+
+                    <div class="form-group">
+                        <select id="services" name="services" required>
+                            <option value="">اختر الخدمات المطلوبة</option>
+                            <option value="تغليف فقط">تغليف فقط</option>
+                            <option value="فني تكيف">فني تكيف</option>
+                            <option value="كهربائي">كهربائي</option>
+                            <option value="جميع الخدمات">جميع الخدمات</option>
+                            <option value="لا أحتاج خدمات إضافية">لا أحتاج خدمات إضافية</option>
+                        </select>
+                    </div>
+                    <div  class="input-group-two">
+                        
+                    <div class="form-group half">
+                        <input type="date" id="preferredDate" name="preferredDate" required>
+                    </div>
+
+                    <div class="form-group half">
+                        <input type="time" id="preferredTime" name="preferredTime" required>
+                    </div>
+                    </div>
+
+
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="ضع قائمة بجمع الاشياء التي تريد نقلها"
+                            rows="3"></textarea>
+                    </div>
+
+                    <!-- reCAPTCHA Section -->
+                    <div class="form-group">
+                        <div class="recaptcha-container">
+                            <div class="recaptcha-checkbox">
+                                <input type="checkbox" id="recaptcha" required>
+                                <label for="recaptcha">أنا لست روبوت</label>
+                            </div>
+                            <div class="recaptcha-info">
+                                <small>هذه الموقع محمية بواسطة reCAPTCHA وتطبق
+                                    <a href="#" style="color: #8E1B1B;">سياسة الخصوصية</a> و
+                                    <a href="#" style="color: #8E1B1B;">شروط الخدمة</a> من Google.</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="elementor-field-group elementor-column elementor-field-type-submit elementor-col-100 e-form__buttons">
+<button class="elementor-button elementor-size-lg submit-btn" type="submit">
+<span class="elementor-button-content-wrapper">
+<span class="elementor-button-text">ارسال الطلب</span>
+</span>
+</button></div>
+
+                    <!-- <button type="submit" class="submit-btn">ارسال الطلب</button> -->
+                </form>
+            </div>
+
+            <!-- Image Container -->
+            <div class="image-container">
+                <img src="image/slider-2.jfif" alt="نقل اثاث"
+                    class="main-image loading" onload="this.classList.remove('loading')">
+
+                <div class="floating-icon">
+                    <img src="https://www.expresshorses.com/wp-content/uploads/2023/03/Group-16.png.webp" alt="icon"
+                        width="78" height="78">
+                </div>
+
+                <div class="floating-icon">
+                    <img src="https://www.expresshorses.com/wp-content/uploads/2023/03/Group-17.png.webp" alt="icon"
+                        width="168" height="168">
+                </div>
+
+                <div class="floating-icon">
+                    <img src="https://www.expresshorses.com/wp-content/uploads/2023/03/Group-14.png.webp" alt="icon"
+                        width="240" height="589">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Features Section -->
+    <div class="features-section">
+        <div class="features-container">
+            <div class="feature-card">
+                <div class="feature-icon"></div>
+                <h3>شحن سريع</h3>
+                <p>اسطول من السيارات المخصصة لنقل الاثاث بأمان وسرعة وسلاسة. مع كفائة عالية في التغليف والتوصيل وسرعة الشحن والنقل.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon"></div>
+                <h3>فريق مدرب</h3>
+                <p>فريق من الفنيين والعاملين المدربين والمهرة اصحاب خبرة طويلة وممتدة في اعمال نقل الاثاث والنقل والشحن بأفضل الاساليب.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon"></div>
+                <h3>افضل الاسعار</h3>
+                <p>نقدم لكم افضل الاسعار مقابل اعلي جودة من الخدمات المقدمة نضمن لك اسعار مناسبة للجميع ولا تقبل المنافسة.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer Start -->
+    <footer>
+        <div class="footer">
+            <div class="col">
+                <div class="logo">
+                    <img src="image/المملكة (2).png" alt="">
+                </div>
+                <p>نــحــن المملكة لنقل الاثاث عــلامة بارزة فــي عالم نقل الاثاث الداخلي والدولي , نحن المملكة لنقل
+                    الاثاث
+                    نمتلك أكبر أسطول سيارات لنقل الاثاث بين جميع مدن المملكة حيث تجوب سيارتنا معظم مدن المملكة شرقا
+                    وغربا
+                    ونفتخر بأننا نقوم بتوفير جميع خدمات النقل المتميزة ذات الجودة العالية</p>
+                <div class="follow">
+                    <div class="icon">
+                        <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.twitter.com/"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class=" col">
+                <h4>روابط مفيدة</h4>
+                <div class="box-link">
+                    <div class="col-link">
+                        <div>
+                            <i class="fa-solid fa-arrow-left"></i>
+                            <a href="index.html"> الرئيسية</a>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-arrow-left"></i>
+                            <a href="من نحن .html"> من نحن</a>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-arrow-left"></i>
+                            <a href="./فروعنا .html"> فروعنا</a>
+                        </div>
+
+                    </div>
+                    <div class=" col-link">
+                        <div>
+                            <i class="fa-solid fa-arrow-left"></i>
+                            <a href="./خدماتنا.html"> خدماتنا</a>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-arrow-left"></i>
+                            <a href="./اتصل بنا.html"> اتصل بنا </a>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col ">
+                <h4>بيانات التواصل</h4>
+                <div class="col-link">
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span> القصيم , المملكة العربية السعودية</span>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                        <span>0560719313</span>
+                    </div>
+                    <div>
+                        <i class="fa-regular fa-envelope"></i> <a href="index.html"> mmlktalathath84@gmail.com</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="Copyright">
+                <p> جميع الحقوق محفوظة &copy; شركة المملكة لنقل الاثاث 2025</p>
+                <div  id="scrollTopBtn">
+                    <i class="fa-regular fa-circle-up"></i>
+                    <a href=""> العودة للاعلي</a>
+                </div>
+            </div>
+    </footer>
+    <script src="Js/script.js"></script>
+
+    <!-- Footer End-->
+    <!-- 🔹 زر الاتصال -->
+<a href="tel:0560719313" class="call-now-btn" aria-label="اتصل الآن">
+  <i class="fa-solid fa-phone"></i>
+</a>
+
+<!-- 🔹 زر الواتساب -->
+<a href="https://wa.me/966545469152" target="_blank" class="whatsapp-float" aria-label="تحدث معنا على واتساب">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+</body>
+
+</html>
